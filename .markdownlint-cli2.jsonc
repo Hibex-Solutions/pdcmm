@@ -1,0 +1,10 @@
+{
+  "config": {
+    "default": true,
+    // Parágrafos longos e tabelas de índice não são quebrados artificialmente.
+    "MD013": false,
+    // CHANGELOG (Keep a Changelog) repete "Adicionado", "Alterado" etc. em cada versão.
+    "MD024": { "siblings_only": true }
+  },
+  "ignores": ["node_modules/**"]
+}

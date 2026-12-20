@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-file MD041 -->
 ## Resumo
 
 <!-- O que muda e por quê. -->

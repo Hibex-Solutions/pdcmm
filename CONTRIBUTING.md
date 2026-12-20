@@ -9,7 +9,7 @@ Ao participar, você concorda em seguir o nosso [Código de Conduta](CODE_OF_CON
 ## Tipos de contribuição
 
 | Tipo | Exemplo | Como enviar |
-|------|---------|-------------|
+| --- | --- | --- |
 | **Editorial** | Erro de digitação, link quebrado, frase confusa, tradução | Pull request direto, sem OpenSpec change |
 | **Mudança no padrão** | Nova definição, nova asserção, alterar ou remover uma asserção | Issue de proposta + OpenSpec change + pull request |
 | **Dúvida ou ideia em aberto** | "A Definição 3 se aplica a empresas sem CNPJ?" | Issue do tipo pergunta |

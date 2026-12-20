@@ -40,5 +40,5 @@ incompatíveis.
 - A Definição 6 não tem a seção "Implementando".
 - A Definição 5 tem um TODO pendente sobre "estrutura de projetos de plataforma".
 
-[Não publicado]: https://github.com/Hibex-Solutions/pdcmm/compare/v0.1.0...HEAD
+[Não publicado]: https://github.com/Hibex-Solutions/pdcmm/compare/4ef1e27...HEAD
 [0.1.0]: https://github.com/Hibex-Solutions/pdcmm/commits/4ef1e27
