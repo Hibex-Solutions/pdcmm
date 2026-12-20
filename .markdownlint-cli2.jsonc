@@ -1,0 +1,8 @@
+{
+  "config": {
+    "default": true,
+    // Parágrafos longos e tabelas de índice não são quebrados artificialmente.
+    "MD013": false
+  },
+  "ignores": ["node_modules/**"]
+}
