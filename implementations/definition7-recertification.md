@@ -30,7 +30,7 @@ Especificação normativa: [definition7-recertification](../openspec/specs/defin
 
 ## PDCMM-7.2 Certificação interna
 
-> A certificação das definições SHALL ser realizada internamente, por colaboradores da própria empresa.
+> A certificação das definições SHALL ser conduzida pela própria empresa e realizada por seus colaboradores. Quando a empresa não tiver colaboradores suficientes para cumprir a `PDCMM-7.4`, a validação SHALL ser feita por uma pessoa externa designada pela empresa, sob acordo de confidencialidade, e essa designação SHALL constar do registro da certificação.
 
 - **Como cumprimos:** _regras, ferramentas e responsáveis que fazem esta asserção ser verdadeira._
 - **Como validar:** _passos que um colaborador consegue seguir para confirmar o cumprimento._

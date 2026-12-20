@@ -12,6 +12,8 @@ incompatíveis.
 
 ## [Não publicado]
 
+## [0.2.0] - 2026-12-20
+
 ### Adicionado
 
 - Guia de contribuição com fluxo de proposta via OpenSpec change.
@@ -36,6 +38,9 @@ incompatíveis.
   certificação.
 - Guia de adoção, mapeamento para ISO/IEC 27001:2022 e LGPD e documento de governança.
 - Verificação na CI de identificadores e de artefatos gerados.
+- `PDCMM-7.2` permite que uma pessoa externa designada, sob acordo de
+  confidencialidade, valide as asserções quando a empresa não tiver colaboradores
+  suficientes para cumprir a `PDCMM-7.4`, o que abre o PDCMM a empresas de uma pessoa.
 
 ### Alterado
 
@@ -64,5 +69,6 @@ incompatíveis.
 - A Definição 6 não tem a seção "Implementando".
 - A Definição 5 tem um TODO pendente sobre "estrutura de projetos de plataforma".
 
-[Não publicado]: https://github.com/Hibex-Solutions/pdcmm/compare/4ef1e27...HEAD
-[0.1.0]: https://github.com/Hibex-Solutions/pdcmm/commits/4ef1e27
+[Não publicado]: https://github.com/Hibex-Solutions/pdcmm/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/Hibex-Solutions/pdcmm/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/Hibex-Solutions/pdcmm/releases/tag/v0.1.0

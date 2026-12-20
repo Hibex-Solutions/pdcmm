@@ -17,7 +17,7 @@ e disponibilizá-los aos seus colaboradores. Ele é publicado gratuitamente, sob
 a licença [CC BY 4.0](./LICENSE), para qualquer empresa que queira adotá-lo.
 
 > [!NOTE]
-> **Estado atual: versão 0.x, em evolução.** As definições estão completas e podem
+> **Estado atual: versão [0.2.0](https://github.com/Hibex-Solutions/pdcmm/releases/tag/v0.2.0), em evolução.** As definições estão completas e podem
 > ser adotadas, mas ainda podem mudar de forma incompatível entre versões MINOR.
 > Cada mudança é registrada no [CHANGELOG](./CHANGELOG.md), e o caminho até a 1.0
 > está em [GOVERNANCE.md](./GOVERNANCE.md#estabilidade-antes-da-10).

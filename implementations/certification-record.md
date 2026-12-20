@@ -18,7 +18,9 @@
 ## Validadores (`PDCMM-7.2`, `PDCMM-7.4`)
 
 Cada definição precisa de pelo menos um validador que não seja o único responsável
-pela sua implementação.
+pela sua implementação. Se a empresa não tiver colaboradores suficientes, registre
+aqui a pessoa externa designada e o acordo de confidencialidade assinado
+(`PDCMM-7.2`).
 
 | Definição | Responsável pela implementação | Validado por |
 | --- | --- | --- |

@@ -125,10 +125,11 @@ O [mapeamento](./mapeamento-normas.md) lista o que fica de fora.
 
 ### Uma empresa de uma pessoa só pode adotar o PDCMM?
 
-Pode seguir as definições, mas não consegue cumprir a `PDCMM-7.4`, que pede um
-validador além do responsável. Até ter um segundo colaborador, registre a Definição 7
-como não conforme, com ação corretiva, em vez de declará-la não aplicável
-(`PDCMM-A.6` não permite).
+Pode. Como ninguém valida sozinho a definição que implementa (`PDCMM-7.4`), a empresa
+designa uma pessoa externa de confiança, como o contador, um mentor ou um sócio de
+outra empresa, para validar as asserções (`PDCMM-7.2`). A designação é registrada na
+certificação, sob acordo de confidencialidade. Essa pessoa valida pelas evidências e
+pelos documentos de validação, sem receber acesso aos dados sensíveis.
 
 ### Saiu uma versão nova do PDCMM. O que fazer?
 

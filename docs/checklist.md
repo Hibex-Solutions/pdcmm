@@ -119,7 +119,7 @@ Especificação: [definition7-recertification](../openspec/specs/definition7-rec
 | ID | Asserção | Texto normativo |
 | --- | --- | --- |
 | `PDCMM-7.1` | Documento de validação para cada asserção | Toda asserção de todas as definições PDCMM SHALL ter um documento de validação de asserção que descreva os passos para verificá-la e a evidência esperada. |
-| `PDCMM-7.2` | Certificação interna | A certificação das definições SHALL ser realizada internamente, por colaboradores da própria empresa. |
+| `PDCMM-7.2` | Certificação interna | A certificação das definições SHALL ser conduzida pela própria empresa e realizada por seus colaboradores. Quando a empresa não tiver colaboradores suficientes para cumprir a `PDCMM-7.4`, a validação SHALL ser feita por uma pessoa externa designada pela empresa, sob acordo de confidencialidade, e essa designação SHALL constar do registro da certificação. |
 | `PDCMM-7.3` | Periodicidade definida | A certificação SHALL acontecer em intervalos regulares, definidos na documentação de implementação da empresa. |
 | `PDCMM-7.4` | Independência de quem valida | Quem valida uma definição SHALL NOT ser o único responsável pela implementação dessa definição. |
 | `PDCMM-7.5` | Registro do resultado | O resultado de cada certificação SHALL ser registrado e mantido no histórico, conforme a Definição 2. |
