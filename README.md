@@ -1,5 +1,5 @@
 <!-- markdownlint-disable-next-line MD041 -->
-![PDCMM - Purely Digital Company Management Model: um prédio feito de pixels com sete janelas acesas, uma para cada definição](./.github/assets/banner.svg)
+![Uma empresa digital representada como um prédio de pixels, com sete janelas acesas ligadas por circuitos às sete definições do PDCMM](./.github/assets/banner.svg)
 
 # PDCMM - Purely Digital Company Management Model
 
