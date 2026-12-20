@@ -1,107 +1,82 @@
+<!-- markdownlint-disable-next-line MD041 -->
+![PDCMM - Purely Digital Company Management Model: um prédio feito de pixels com sete janelas acesas, uma para cada definição](./.github/assets/banner.svg)
+
 # PDCMM - Purely Digital Company Management Model
 
-> Em português: Modelo de Gestão de Empresa Puramente Digital.
+[![CI](https://github.com/Hibex-Solutions/pdcmm/actions/workflows/ci.yml/badge.svg)](https://github.com/Hibex-Solutions/pdcmm/actions/workflows/ci.yml)
+[![Licença: CC BY 4.0](https://img.shields.io/badge/licen%C3%A7a-CC%20BY%204.0-lightgrey.svg)](./LICENSE)
+[![Especificado com OpenSpec](https://img.shields.io/badge/especificado%20com-OpenSpec-0ea5e9.svg)](https://github.com/Fission-AI/OpenSpec)
+[![Contribuições bem-vindas](https://img.shields.io/badge/contribui%C3%A7%C3%B5es-bem--vindas-brightgreen.svg)](./CONTRIBUTING.md)
 
-PDCMM é um padrão para documentar os processos de gestão de uma empresa
-puramente digital, criado por _Hibex Solutions_ para documentar seus próprios
-processos e disponibilizar a seus colaboradores, e de forma gratuita sob os
-termos da [Licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](./LICENSE)
-a quem desejar implementar o padrão em suas próprias empresas.
+> **Modelo de Gestão de Empresa Puramente Digital.** Um padrão aberto para
+> documentar, de forma digital, verificável e transparente, como uma empresa
+> nascida no software é gerida.
 
-## Definição de empresa puramente digital
+O PDCMM foi criado pela _Hibex Solutions_ para documentar os próprios processos
+e disponibilizá-los aos seus colaboradores. Ele é publicado gratuitamente, sob
+a licença [CC BY 4.0](./LICENSE), para qualquer empresa que queira adotá-lo.
 
-Entendemos por uma empresa puramente digital, a que oferece produtos ou
-serviços que não são físicos desde o nascimento, ou seja, já nasceram como
-serviços digitais. Portanto precisam gerenciar seus serviços e produtos tendo
-como base as plataformas digitais de software.
+**Neste documento:**
+[O que é](#o-que-é-uma-empresa-puramente-digital) ·
+[A proposta](#a-proposta-pdcmm) ·
+[As 7 definições](#as-definições-pdcmm) ·
+[Como adotar](#como-adotar-o-pdcmm) ·
+[Estrutura](#estrutura-do-repositório) ·
+[Contribuindo](#contribuindo) ·
+[Licença](#licença)
 
-Desde seus produtos e serviços, o gerenciamento de seus colaboradores, os
-trabalhos realizados por eles, o processo de produção, entrega e suporte a
-usuários finais, além da gestão de campanhas de marketing, e tudo mais que seja
-necessário para funcionamento da empresa; tudo é feito através do uso de
-software, sejam próprios ou de terceiros.
+## O que é uma empresa puramente digital?
 
-Isso nos revela que o mundo do software é real a essas empresas desde o seu
-nascimento, e permanecerá dessa forma nos dias que se seguem. Para essas
-empresas, o software não é um luxo ou complemento a necessidades, mas trata-se
-da sua realidade e existência.
+É uma empresa cujos produtos ou serviços **nasceram digitais**: não são, nem
+foram, físicos. Por isso, tudo nela é gerido sobre plataformas de software,
+próprias ou de terceiros:
 
-Essa é uma **"Empresa Puramente Digital"** _(Purely Digital Company)_.
+- os produtos e serviços;
+- os colaboradores e o trabalho que eles realizam;
+- a produção, a entrega e o suporte aos usuários finais;
+- o marketing e tudo mais que a empresa precisa para funcionar.
+
+Para essas empresas, o software não é um luxo nem um complemento. É a sua
+realidade e a sua existência, desde o nascimento. Essa é uma
+**Empresa Puramente Digital** _(Purely Digital Company)_.
 
 ## A proposta PDCMM
 
-A proposta é que tais empresas devem não somente gerenciar seus artefatos de
-softwares e documentos de forma digital, mas o seu próprio modelo de gestão
-deve ser palpável digitalmente também. Basicamente toda a propriedade
-intelectual é digital, e compreende seu inventário de softwares, processos e
-todas as informações relevantes para a manutenção da empresa.
+Se toda a propriedade intelectual de uma empresa é digital (seu inventário de
+softwares, processos e informações), então **o próprio modelo de gestão também
+deve ser digital e palpável**, e não apenas os artefatos que ela produz.
 
-PDCMM é uma forma de estruturar essas informações digitais e
-disponibilizá-las de forma transparente, segura e bem documentada aos
-colaboradores de uma _Empresa Puramente Digital_.
-
-## Como implementar PDCMM?
-
-A implementação de PDCMM em uma empresa consiste em seguir 3 (três) simples passos:
-
-### 1. Concordar com o conjunto de definições PDCMM
-
-Quando você disponibiliza este _Conjunto de Definições PDCMM_ de forma explícita
-em sua estrutura, você está concordando com elas.
-
-### 2. Disponibilizar a documentação PDCMM aos colaboradores
-
-A documentação PDCMM é a junção deste guia, mais a documentação de
-implementação das definições (que é próprio de cada empresa). Juntos formam
-a _documentação PDCMM_, e essa documentação deve estar disponível a todos os
-colaboradores, independente da função na empresa.
-
-### 3. Seguir todas as definições da documentação PDCMM
-
-O ato de seguir as definições é uma questão cultural da empresa, e a forma como
-isso é validado também é próprio de cada empresa, porém isso estará definido na
-documentação de implementação. Portanto, a documentação de implementação do
-PDCMM deve expor as recomendações e regras de implementação, bem como a forma
-de validar se tais recomendações e regras estão sendo seguidas adequadamente.
-
-Quando é possível validar o seguimento das recomendações e regras, também é
-possível validar que este passo 3 (três) está em conformidade, e isso é o que
-certifica um PDCMM devidamente implementado.
-
-## O Guia PDCMM
-
-O PDCMM de uma empresa é o conjunto de documentos digitais, incluindo este guia,
-mas também todas suas referências, histórico de mudança nos documentos,
-histórico de registros de ações internas, além da própria cultura da empresa ao
-seguir as definições PDCMM.
+O PDCMM é uma forma de estruturar essas informações e disponibilizá-las de modo
+transparente, seguro e bem documentado aos colaboradores.
 
 > O PDCMM de uma empresa pode ser interpretado como seu _inventário de
-> propriedade intelectual digital_.
+> propriedade intelectual digital_: este guia, os documentos de implementação,
+> o histórico de mudanças desses documentos, o registro das ações internas e a
+> própria cultura da empresa ao seguir as definições.
 
-Este guia define o que é um PDCMM e contém 7 (sete) definições formais, cada
-uma com um conjunto de asserções que certificam como validar uma implementação.
+### Guia + implementação = documentação PDCMM
 
-Porém, este guia, propositalmente não define como implementar as definições em
-si. Ao invés disso, deixa a cargo de cada empresa complementar o PDCMM, com a
-disponibilização de um documento de implementação para cada uma das 7 (sete)
-definições. Esse conjunto de documentos de implementação são chamados de
-**"documentação de implementação PDCMM"**.
+Este guia diz **o que** precisa ser verdade, mas propositalmente não diz
+**como** fazer. Cada empresa escreve um documento de implementação para cada
+definição.
 
-Portanto uma empresa deve unir este guia a seus documentos de implementação, e
-juntos formarão a **"documentação PDCMM"**.
+| Peça | Quem escreve | O que contém |
+| --- | --- | --- |
+| **Guia PDCMM** (este repositório) | Comunidade PDCMM | As definições e as asserções que validam cada uma |
+| **Documentação de implementação** | Cada empresa | Como a empresa cumpre cada definição e como verifica isso |
+| **Documentação PDCMM** | — | A soma das duas, disponível a todos os colaboradores |
 
 ## As definições PDCMM
 
-As definições PDCMM são mantidas como especificações [OpenSpec](https://github.com/Fission-AI/OpenSpec)
-em [`openspec/specs/`](./openspec/specs/). Cada definição é uma _capability_, e
-cada asserção é um _requirement_ normativo (escrito com `SHALL`/`MUST`)
-acompanhado de cenários (`WHEN`/`THEN`) que descrevem como validá-lo.
+O padrão tem 7 (sete) definições formais. Cada uma tem um conjunto de
+**asserções**: frases que devem ser sempre verdadeiras e que dizem como validar
+uma implementação.
 
-_Uma asserção_ é uma frase que deve ser considerada verdade sempre.
-
-_Um documento de validação de asserção_ descreve os passos necessários para
-validar se de fato a asserção é verdadeira no contexto validado, e portanto,
-são os passos para certificação da definição.
+As definições são mantidas como especificações
+[OpenSpec](https://github.com/Fission-AI/OpenSpec) em
+[`openspec/specs/`](./openspec/specs/). Cada definição é uma _capability_, e
+cada asserção é um _requirement_ normativo (`SHALL`/`MUST`) acompanhado de
+cenários (`WHEN`/`THEN`) que mostram como validá-lo.
 
 | # | Definição | Especificação | Modelo de implementação |
 | --- | --- | --- | --- |
@@ -114,33 +89,65 @@ são os passos para certificação da definição.
 | 6 | Os colaboradores devem saber lidar com dados sensíveis | [definition6-sensitive-data](./openspec/specs/definition6-sensitive-data/spec.md) | [definition6-sensitive-data.md](./implementations/definition6-sensitive-data.md) |
 | 7 | As asserções devem ser certificadas interna e periodicamente | _Pendente_ | [definition7-recertification.md](./implementations/definition7-recertification.md) |
 
-A _Hibex Solutions_ publica sua própria implementação como exemplo em
-[`docs/implementacao-referencia.md`](./docs/implementacao-referencia.md).
+Quer ver um exemplo real? A _Hibex Solutions_ publica a própria implementação
+em [`docs/implementacao-referencia.md`](./docs/implementacao-referencia.md).
 
-### Pendências conhecidas
+## Como adotar o PDCMM
 
-- Definição 7: texto e asserções ainda não escritos.
-- Definição 6: implementação de referência ainda não escrita.
-- Definição 5: falta a referência à documentação sobre "estrutura de projetos de plataforma".
+Adotar o PDCMM em uma empresa leva 3 (três) passos:
+
+1. **Concordar com as definições.** Ao disponibilizar o conjunto de definições
+   PDCMM de forma explícita na sua estrutura, a empresa declara que concorda
+   com elas.
+2. **Disponibilizar a documentação PDCMM.** Escreva os documentos de
+   implementação (partindo dos [modelos](./implementations/)) e deixe a
+   documentação PDCMM acessível a todos os colaboradores, independentemente da
+   função.
+3. **Seguir as definições e validar que são seguidas.** Seguir as definições é
+   uma questão de cultura. Por isso, cada documento de implementação deve expor
+   as regras e recomendações e também **como verificar** se elas estão sendo
+   cumpridas.
+
+Quando é possível validar o cumprimento dessas regras, o passo 3 está em
+conformidade, e é isso que certifica um PDCMM devidamente implementado.
 
 ## Estrutura do repositório
 
 ```text
 openspec/
   config.yaml          # configuração do OpenSpec (idioma pt-BR)
-  specs/<capability>/  # definições PDCMM normativas
+  specs/<capability>/  # definições PDCMM normativas (fonte da verdade)
   changes/             # propostas de mudança em andamento
 implementations/       # modelos dos documentos de implementação de cada empresa
 docs/                  # implementação de referência da Hibex Solutions
+.github/               # CI, modelos de issue e pull request
 ```
 
-## Propondo mudanças nas definições
+## Roadmap
 
-Mudanças nas definições seguem o fluxo do OpenSpec: abra uma proposta em
-`openspec/changes/<nome-da-mudanca>/` com `proposal.md`, `tasks.md` e os _deltas_
-das specs afetadas (`## ADDED`, `## MODIFIED`, `## REMOVED Requirements`).
-Depois da aprovação, a mudança é arquivada com `openspec archive` e as specs em
-`openspec/specs/` são atualizadas.
+Pendências conhecidas no padrão:
+
+- [ ] Definição 7: texto e asserções ainda não escritos.
+- [ ] Definição 6: implementação de referência ainda não escrita.
+- [ ] Definição 5: falta a referência à documentação sobre "estrutura de projetos de plataforma".
+
+Ideias para o futuro:
+
+- [ ] Versão do padrão em inglês.
+- [ ] Mais exemplos de implementação, além da referência da Hibex Solutions.
+
+O histórico de versões está no [CHANGELOG](./CHANGELOG.md).
+
+## Contribuindo
+
+Contribuições são muito bem-vindas, de correções de texto a novas asserções.
+
+- **Correção editorial** (erro de digitação, link quebrado, frase confusa):
+  abra um pull request direto.
+- **Mudança no padrão** (nova definição, nova asserção, alteração de uma
+  asserção): abra uma [issue de proposta](https://github.com/Hibex-Solutions/pdcmm/issues/new/choose)
+  e depois um OpenSpec change em `openspec/changes/<nome-da-mudanca>/`.
+- **Dúvidas e ideias:** abra uma issue do tipo pergunta.
 
 Antes de abrir um pull request, valide localmente:
 
@@ -150,7 +157,12 @@ npx markdownlint-cli2 "**/*.md"
 ```
 
 A integração contínua executa essas validações e uma verificação de links em
-todo pull request. O passo a passo completo está em [CONTRIBUTING.md](./CONTRIBUTING.md).
+todo pull request. O passo a passo completo está em
+[CONTRIBUTING.md](./CONTRIBUTING.md).
+
+Ao participar, você concorda com o nosso [Código de Conduta](./CODE_OF_CONDUCT.md).
+Encontrou algo que expõe dados sensíveis? Siga a [política de segurança](./SECURITY.md)
+em vez de abrir uma issue pública.
 
 ## Licença
 
