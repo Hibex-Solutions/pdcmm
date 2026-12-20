@@ -8,6 +8,10 @@ passo 3 de "Como implementar PDCMM?" (seguir as definições e validar que estã
 sendo seguidas) não tem regra que garanta que a validação se repita ao longo do
 tempo.
 
+## Tipo de versão
+
+MINOR: acrescenta uma nova definição sem alterar as existentes.
+
 ## O que muda
 
 - Nova capability `definition7-recertification`, com as asserções da Definição 7
