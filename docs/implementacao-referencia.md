@@ -3,7 +3,25 @@
 Este documento reúne a implementação de referência adotada pela _Hibex Solutions_
 para cada definição PDCMM. Ela é um exemplo, e não faz parte da norma: as
 definições normativas estão em [`openspec/specs/`](../openspec/specs/), e cada
-empresa documenta sua própria implementação em [`implementations/`](../implementations/).
+empresa documenta sua própria implementação a partir dos modelos em
+[`implementations/`](../implementations/). Os identificadores `PDCMM-x.y` citados
+abaixo estão no [checklist](./checklist.md).
+
+## Adoção do PDCMM
+
+> **[SUPOSIÇÃO]** Proposta inicial para as asserções de adoção da v0.2.0; nomes de arquivos são sugestões.
+
+A documentação PDCMM reside no repositório Git `company`, acessível a todos os
+colaboradores (`PDCMM-A.3`). Nele ficam:
+
+- `docs/pdcmm-definition.md`: as definições PDCMM adotadas, na versão declarada (`PDCMM-A.1`)
+- `docs/pdcmm-implementation/`: um documento de implementação por definição (`PDCMM-A.2`)
+- `docs/pdcmm-conformance.md`: a declaração de conformidade, com a versão do PDCMM, o
+  escopo, os responsáveis por definição e as asserções não aplicáveis
+  (`PDCMM-A.5`, `PDCMM-A.6`, `PDCMM-A.7`)
+
+Um sócio é o responsável pela adoção. Toda troca de responsável é feita por commit na
+declaração, o que mantém o histórico das designações.
 
 ## Definição 1 - Tudo é digital
 
@@ -11,6 +29,9 @@ empresa documenta sua própria implementação em [`implementations/`](../implem
 
 - Use um serviço de armazenamento em nuvem, e centralize os dados em um único local
 - Faça backup periódico para mídias físicas que estejam sob propriedade da empresa
+- **[SUPOSIÇÃO]** A cada trimestre, restaure uma amostra do backup em um diretório vazio, compare com a
+  origem (por exemplo, com `git fsck` e comparando o último commit de cada repositório)
+  e registre o resultado em `certifications/backup-tests.md` (`PDCMM-1.5`)
 
 ## Definição 2 - Tudo deve ter histórico armazenado
 
@@ -170,6 +191,15 @@ Revisões periódicas:
 - Pelo menos uma vez por ano, as chaves de segurança/proteção e as cópias físicas devem ser
   inspecionadas, testando de fato a recuperação de acesso por meio delas
 
+Saída e mudança de função (`PDCMM-6.11`), **[SUPOSIÇÃO]** proposta inicial:
+
+- A saída de um colaborador segue um roteiro em `docs/offboarding.md`, que lista cada
+  serviço do inventário com acesso a revogar
+- Segredos compartilhados que a pessoa conhecia (senhas de contas comuns, chaves de API)
+  são trocados no mesmo dia, e a troca é registrada no inventário
+- Na mudança de função, os acessos da pessoa são comparados com os da camada da nova
+  função, e os excedentes são revogados
+
 > A "Definição 6" depende da "Definição 3", pois os dados sensíveis fazem parte do inventário.
 
 ## Definição 7 - As asserções devem ser certificadas interna e periodicamente
@@ -181,11 +211,12 @@ Revisões periódicas:
 Os documentos de validação de asserção devem residir no repositório `company`, em
 `docs/validations/`, com um arquivo por definição (ex.: `docs/validations/definition1.md`).
 Cada documento lista as asserções da definição e, para cada uma, os passos necessários para
-verificá-la e a evidência esperada.
+verificá-la e a evidência esperada. Os [modelos de implementação](../implementations/) já
+trazem esses campos para cada asserção.
 
 Cada ciclo de certificação deve ser registrado em `certifications/`, com um diretório por
 ciclo nomeado pela data de início (ex.: `certifications/2026-12-01/`), contendo pelo menos um
-`README.md` com:
+`README.md`, a partir do [modelo de registro](../implementations/certification-record.md), com:
 
 - A versão do guia PDCMM utilizada
 - Os colaboradores que participaram e qual definição cada um validou

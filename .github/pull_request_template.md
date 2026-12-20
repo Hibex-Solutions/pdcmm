@@ -20,6 +20,8 @@ Issue relacionada: #
 - [ ] `openspec validate <change-id> --strict` passa
 - [ ] `proposal.md` indica o tipo de versão (MAJOR/MINOR/PATCH)
 - [ ] Cada asserção nova ou alterada tem pelo menos um scenario
+- [ ] Cada asserção nova tem um identificador `PDCMM-<definição>.<número>` inédito
+- [ ] Rodei `node scripts/gerar-artefatos.mjs` e incluí os arquivos regenerados
 
 ## Checklist
 

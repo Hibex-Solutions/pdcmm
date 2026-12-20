@@ -46,7 +46,7 @@ Exemplo de delta para uma nova asserção na Definição 2:
 ```markdown
 ## ADDED Requirements
 
-### Requirement: Retenção mínima do histórico
+### Requirement: PDCMM-2.4 Retenção mínima do histórico
 A empresa SHALL manter o histórico de alterações dos artefatos por, no mínimo, 5 anos.
 
 #### Scenario: Auditoria de um artefato antigo
@@ -54,6 +54,27 @@ A empresa SHALL manter o histórico de alterações dos artefatos por, no mínim
 - **WHEN** um auditor consulta seu histórico
 - **THEN** todas as alterações desde a criação estão disponíveis
 ```
+
+### Identificadores das asserções
+
+Todo requirement começa com um identificador estável no formato
+`PDCMM-<definição>.<número>`, como em `PDCMM-2.4` acima. A adoção do PDCMM usa a
+letra `A` (`PDCMM-A.1`). Uma nova asserção recebe o próximo número livre da sua
+definição; um identificador nunca é reaproveitado, nem quando a asserção é removida.
+As regras completas estão em [GOVERNANCE.md](GOVERNANCE.md#identificadores-das-asserções).
+
+### Artefatos gerados
+
+O [checklist](docs/checklist.md), a [planilha de certificação](docs/checklist.csv) e
+os [modelos de implementação](implementations/) de cada definição são gerados a partir
+das specs. Depois de arquivar uma change, regenere-os:
+
+```sh
+node scripts/gerar-artefatos.mjs
+```
+
+A integração contínua roda o mesmo script com `--check` e falha se algum desses
+arquivos estiver desatualizado ou se algum identificador estiver fora do padrão.
 
 ## Fluxo de uma mudança no padrão
 
@@ -69,7 +90,8 @@ A empresa SHALL manter o histórico de alterações dos artefatos por, no mínim
 
    Use um `change-id` em kebab-case que comece com um verbo, por exemplo
    `add-retencao-historico` ou `update-definicao-6-niveis-sigilo`.
-4. **Valide localmente:** `openspec validate <change-id> --strict`.
+4. **Valide localmente:** `openspec validate <change-id> --strict`. Se a change já
+   foi arquivada no branch, rode também `node scripts/gerar-artefatos.mjs`.
 5. **Abra o pull request** preenchendo o modelo. Um PR de mudança no padrão
    contém a change *e*, se já houver consenso, a atualização do texto
    correspondente (README, `implementations/`).

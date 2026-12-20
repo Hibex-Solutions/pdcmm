@@ -24,6 +24,18 @@ incompatíveis.
 - Implementação de referência das Definições 6 e 7, e estrutura do repositório
   de plataforma na Definição 5.
 - Banner ilustrativo do projeto em `.github/assets/banner.svg`.
+- Identificadores estáveis para todas as asserções, no formato
+  `PDCMM-<definição>.<número>` (por exemplo, `PDCMM-6.11`).
+- Asserções `PDCMM-A.5` (declaração de conformidade), `PDCMM-A.6` (asserções não
+  aplicáveis justificadas) e `PDCMM-A.7` (responsáveis designados).
+- Asserção `PDCMM-1.5` (teste de restauração do backup).
+- Asserção `PDCMM-6.11` (revisão de acessos em movimentações de colaboradores).
+- Checklist de asserções em Markdown e CSV, gerado a partir das specs.
+- Modelos de implementação com "como cumprimos", "como validar" e "evidência" para
+  cada asserção, mais modelos de declaração de conformidade e de registro de
+  certificação.
+- Guia de adoção, mapeamento para ISO/IEC 27001:2022 e LGPD e documento de governança.
+- Verificação na CI de identificadores e de artefatos gerados.
 
 ### Alterado
 
@@ -33,6 +45,10 @@ incompatíveis.
   continua disponível sob Apache-2.0.
 - README reorganizado: badges, sumário, passos de adoção, roadmap e seção de
   contribuição.
+- **Incompatível:** `PDCMM-A.4` passa a exigir a validação apenas das asserções
+  aplicáveis, e as novas asserções `PDCMM-A.5`, `PDCMM-A.7`, `PDCMM-1.5` e
+  `PDCMM-6.11` são obrigatórias. Uma empresa em conformidade com a v0.1.0 precisa
+  cumpri-las para declarar a próxima versão.
 
 ## [0.1.0] - 2024-07-11
 
