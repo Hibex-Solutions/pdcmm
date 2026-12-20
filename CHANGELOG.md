@@ -19,12 +19,15 @@ incompatíveis.
 - Política de segurança com relato privado de vulnerabilidades.
 - Modelos de issue e pull request, e arquivo CODEOWNERS.
 - Este CHANGELOG.
+- Banner ilustrativo do projeto em `.github/assets/banner.svg`.
 
 ### Alterado
 
 - Licença do texto alterada de Apache-2.0 para Creative Commons Atribuição 4.0
   Internacional (CC BY 4.0), mais adequada a um padrão em texto. A v0.1.0
   continua disponível sob Apache-2.0.
+- README reorganizado: badges, sumário, passos de adoção, roadmap e seção de
+  contribuição.
 
 ## [0.1.0] - 2024-07-11
 
