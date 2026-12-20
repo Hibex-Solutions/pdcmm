@@ -19,7 +19,7 @@ empresa documenta sua própria implementação em [`implementations/`](../implem
 > Use [Git Large File Storage](https://git-lfs.com) para arquivos grandes e binários
 
 Você também pode usar outros mecanismos, por exemplo: Se usar Google Drive ou serviços de
-armazenamento na nuvem, eles já tem o histórico de modificações embutidos. Porém nesses casos
+armazenamento na nuvem, eles já têm o histórico de modificações embutido. Porém nesses casos
 você precisa garantir que seus backups também contenham o histórico e não só o conteúdo dos arquivos.
 
 > A "Definição 2" depende da "Definição 1" e também a implementa
@@ -39,12 +39,12 @@ inventário digital. O inventário digital deve estar descrito de forma resumida
 neste arquivo porém devem existir outros arquivos que o complementem.
 
 Como existem vários tipos de inventário, inclusive financeiros, fiscais, tecnológicos, etc.
-Nem tudo deve estar totalmente legível a todos, pois podem existir dados "secretos". Para tal
-podem haver dentro do diretório de inventário referência a outros repositórios Git como
+Nem tudo deve estar totalmente legível a todos, pois podem existir dados "secretos". Para tal,
+pode haver, dentro do diretório de inventário, referências a outros repositórios Git como
 submódulos, como: `inventory/accounting` para dados contábeis ou ainda `inventory/financial`
 para dados financeiros.
 
-Quando repositórios de inventário, tais devem ser nomeados com o prefixo `company-inventory`.
+Quando houver repositórios de inventário, estes devem ser nomeados com o prefixo `company-inventory`.
 Ex: `company-inventory-accounting` e `company-inventory-financial`.
 
 Exemplos de registros de inventário:
@@ -60,10 +60,10 @@ Exemplos de registros de inventário:
 Quanto ao inventário, não apenas as informações de registro são importantes, mas também os
 dados sensíveis relacionados a cada registro, como:
 
-- Chaves de sistema operacionais para computadores adquiridos
+- Chaves de sistemas operacionais para computadores adquiridos
 - Nomes de usuários, senhas e segredos para serviços contratados
 
-Caso existam softwares proprietário para gestão desses inventários, ou outros mecanismos para tal,
+Caso existam softwares proprietários para gestão desses inventários, ou outros mecanismos para tal,
 a aplicação deve residir no repositório do inventário, ou deve ser referenciado lá.
 
 > A "Definição 3" depende da "Definição 2", pois espera-se que toda movimentação seja registrada.
@@ -72,7 +72,7 @@ a aplicação deve residir no repositório do inventário, ou deve ser referenci
 
 Deve existir um repositório Git para armazenar informações de colaboradores, e este repositório
 deve ser referenciado como um submódulo Git em `collaborators/`. O repositório deve conter pelo
-menos um arquivo `README.md` para esses registros, mas pode estar distribuídos em outros arquivos
+menos um arquivo `README.md` para esses registros, mas podem estar distribuídos em outros arquivos
 e diretórios dentro do repositório, desde que sejam mapeados em `collaborators/README.md`.
 
 Caso exista um software proprietário para essa gestão, ou outros mecanismos para tal, esses devem
@@ -108,12 +108,94 @@ mesmo assim devem ser consolidados em um repositório de plataforma, de forma qu
 `/products/platform` sempre existirá como produto central, e ele deve referenciar todos
 os demais produtos de software que compõem a plataforma.
 
-> **Pendente:** incluir referência à documentação sobre "estrutura de projetos de plataforma".
+### Estrutura do repositório de plataforma
+
+> **[SUPOSIÇÃO]** O documento "estrutura de projetos de plataforma" não existia. A
+> estrutura mínima abaixo foi proposta para substituí-lo.
+
+O repositório `/products/platform` deve seguir pelo menos a estrutura abaixo:
+
+```text
+platform/
+├── README.md        # visão geral da plataforma e índice de todos os produtos que a compõem
+├── docs/            # arquitetura, decisões (ADRs) e especificações transversais
+└── products/        # um submódulo Git para cada produto de software da plataforma
+    └── <produto>/
+```
+
+- O `README.md` da plataforma deve listar cada produto, seu propósito, o time responsável
+  e a situação atual (em idealização, em desenvolvimento, em produção ou descontinuado)
+- Decisões que afetam mais de um produto devem ser registradas em `docs/` da plataforma
+- Cada produto continua responsável por suas próprias especificações e documentação
 
 ## Definição 6 - Os colaboradores devem saber lidar com dados sensíveis
 
-> **Pendente:** a implementação de referência desta definição ainda será escrita.
+**NUNCA ARMAZENE SEGREDOS EM TEXTO PURO. USE UM COFRE DE SEGREDOS E DOCUMENTE ONDE CADA UM ESTÁ.**
+
+> **[SUPOSIÇÃO]** Toda esta seção é uma proposta inicial, seguindo o estilo das demais
+> definições. Os nomes de arquivos, os níveis de sigilo e as periodicidades são sugestões.
+
+A documentação desta definição deve residir no repositório `company`, em
+`docs/sensitive-data.md`, e deve descrever:
+
+- Os níveis de sigilo adotados pela empresa e o que cada nível exige para acesso e armazenamento
+- A técnica oficial de compartilhamento de dados sensíveis entre colaboradores
+- O processo de proteção (onde e como os dados são armazenados) e o processo de recuperação
+
+Sugerimos, no mínimo, os seguintes níveis de sigilo:
+
+| Nível | Exemplo | Exigência mínima |
+| ----- | ------- | ---------------- |
+| Público | Site institucional, documentação aberta | Nenhuma |
+| Interno | Esta documentação PDCMM, `collaborators/` | Ser colaborador |
+| Confidencial | `inventory/financial`, contratos | Acesso nominal e registrado |
+| Restrito | Chaves raiz, senhas de contas administrativas | Cofre de segredos, autenticação multifator e cópia física sobressalente |
+
+Os dados sensíveis devem ser armazenados em um cofre de segredos (gerenciador de senhas
+corporativo ou serviço de gestão de segredos do provedor de nuvem). Quando for necessário
+mantê-los em repositórios Git, eles devem estar criptografados (ex.: [SOPS](https://github.com/getsops/sops)
+ou [git-crypt](https://github.com/AGWA/git-crypt)), nunca em texto puro.
+
+O inventário (Definição 3) deve referenciar o local de cada dado sensível, nunca o dado em si.
+Assim os dados podem ser encontrados pela documentação ainda que não possam ser acessados.
+
+Para os dados do nível mais alto, o meio sobressalente final deve ser físico (ex.: códigos de
+recuperação impressos) e existir em pelo menos 2 (duas) cópias guardadas em locais distintos,
+sob responsabilidade de pessoas diferentes.
+
+Revisões periódicas:
+
+- Pelo menos uma vez por ano, cada colaborador deve passar por uma revisão de conhecimento
+  sobre a técnica de compartilhamento, e o resultado deve ser registrado
+- Pelo menos uma vez por ano, as chaves de segurança/proteção e as cópias físicas devem ser
+  inspecionadas, testando de fato a recuperação de acesso por meio delas
+
+> A "Definição 6" depende da "Definição 3", pois os dados sensíveis fazem parte do inventário.
 
 ## Definição 7 - As asserções devem ser certificadas interna e periodicamente
 
-> **Pendente:** esta definição ainda será escrita.
+> **[SUPOSIÇÃO]** Proposta inicial; a periodicidade anual e os nomes de diretórios são sugestões.
+
+**CERTIFIQUE TODAS AS DEFINIÇÕES PELO MENOS UMA VEZ POR ANO E REGISTRE O RESULTADO NO GIT.**
+
+Os documentos de validação de asserção devem residir no repositório `company`, em
+`docs/validations/`, com um arquivo por definição (ex.: `docs/validations/definition1.md`).
+Cada documento lista as asserções da definição e, para cada uma, os passos necessários para
+verificá-la e a evidência esperada.
+
+Cada ciclo de certificação deve ser registrado em `certifications/`, com um diretório por
+ciclo nomeado pela data de início (ex.: `certifications/2026-12-01/`), contendo pelo menos um
+`README.md` com:
+
+- A versão do guia PDCMM utilizada
+- Os colaboradores que participaram e qual definição cada um validou
+- O resultado de cada asserção: conforme, não conforme ou não aplicável, com a evidência
+- As ações corretivas abertas, com responsável e prazo
+- A situação das ações corretivas abertas no ciclo anterior
+
+A cada mudança relevante, como troca de gestão, entrada ou saída de colaboradores com acesso a
+dados restritos, ou adoção de um novo serviço essencial, recomenda-se uma certificação
+extraordinária das definições afetadas.
+
+> A "Definição 7" depende de todas as demais definições, pois as certifica, e da "Definição 2",
+> pois seus registros também devem ter histórico.

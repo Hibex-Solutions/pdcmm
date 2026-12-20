@@ -81,10 +81,10 @@ seguir as definições PDCMM.
 Este guia define o que é um PDCMM e contém 7 (sete) definições formais, cada
 uma com um conjunto de asserções que certificam como validar uma implementação.
 
-Porém, este guia, propositalmente não define como implementar as definições em
-si. Ao invés disso, deixa a cargo de cada empresa complementar o PDCMM, com a
+Porém, este guia, propositalmente, não define como implementar as definições em
+si. Em vez disso, deixa a cargo de cada empresa complementar o PDCMM, com a
 disponibilização de um documento de implementação para cada uma das 7 (sete)
-definições. Esse conjunto de documentos de implementação são chamados de
+definições. Esse conjunto de documentos de implementação é chamado de
 **"documentação de implementação PDCMM"**.
 
 Portanto uma empresa deve unir este guia a seus documentos de implementação, e
@@ -112,16 +112,10 @@ são os passos para certificação da definição.
 | 4 | A composição dos colaboradores deve estar catalogada | [definition4-collaborators](./openspec/specs/definition4-collaborators/spec.md) | [definition4-collaborators.md](./implementations/definition4-collaborators.md) |
 | 5 | Todos os produtos e serviços devem estar catalogados | [definition5-products](./openspec/specs/definition5-products/spec.md) | [definition5-products.md](./implementations/definition5-products.md) |
 | 6 | Os colaboradores devem saber lidar com dados sensíveis | [definition6-sensitive-data](./openspec/specs/definition6-sensitive-data/spec.md) | [definition6-sensitive-data.md](./implementations/definition6-sensitive-data.md) |
-| 7 | As asserções devem ser certificadas interna e periodicamente | _Pendente_ | [definition7-recertification.md](./implementations/definition7-recertification.md) |
+| 7 | As asserções devem ser certificadas interna e periodicamente | [definition7-recertification](./openspec/specs/definition7-recertification/spec.md) | [definition7-recertification.md](./implementations/definition7-recertification.md) |
 
 A _Hibex Solutions_ publica sua própria implementação como exemplo em
 [`docs/implementacao-referencia.md`](./docs/implementacao-referencia.md).
-
-### Pendências conhecidas
-
-- Definição 7: texto e asserções ainda não escritos.
-- Definição 6: implementação de referência ainda não escrita.
-- Definição 5: falta a referência à documentação sobre "estrutura de projetos de plataforma".
 
 ## Estrutura do repositório
 
