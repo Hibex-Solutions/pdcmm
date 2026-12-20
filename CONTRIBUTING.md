@@ -113,5 +113,7 @@ Prefira mensagens no imperativo e em português, por exemplo
 
 ## Licença das contribuições
 
-Ao enviar uma contribuição você concorda que ela seja distribuída sob a mesma
-licença do repositório (veja [LICENSE](LICENSE)).
+O texto do PDCMM é licenciado sob
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br) (veja [LICENSE](LICENSE)).
+Ao enviar uma contribuição você declara que tem o direito de fazê-lo e concorda
+que ela seja distribuída sob essa mesma licença.
