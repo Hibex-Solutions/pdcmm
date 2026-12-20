@@ -23,6 +23,7 @@ incompatíveis.
   como spec `definition7-recertification`.
 - Implementação de referência das Definições 6 e 7, e estrutura do repositório
   de plataforma na Definição 5.
+- Banner ilustrativo do projeto em `.github/assets/banner.svg`.
 
 ### Alterado
 
@@ -30,6 +31,8 @@ incompatíveis.
 - Licença do texto alterada de Apache-2.0 para Creative Commons Atribuição 4.0
   Internacional (CC BY 4.0), mais adequada a um padrão em texto. A v0.1.0
   continua disponível sob Apache-2.0.
+- README reorganizado: badges, sumário, passos de adoção, roadmap e seção de
+  contribuição.
 
 ## [0.1.0] - 2024-07-11
 
