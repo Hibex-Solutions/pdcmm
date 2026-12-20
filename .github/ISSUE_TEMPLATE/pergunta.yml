@@ -1,0 +1,16 @@
+name: Pergunta ou dúvida de implementação
+description: Dúvidas sobre como interpretar ou implementar uma definição na sua empresa.
+title: "[Pergunta] "
+labels: ["pergunta"]
+body:
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Pergunta
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+      description: Porte da empresa, ferramentas usadas, definição envolvida. Não inclua dados sensíveis.
