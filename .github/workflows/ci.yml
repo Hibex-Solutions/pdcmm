@@ -21,6 +21,16 @@ jobs:
           node-version: 22
       - run: npx --yes @fission-ai/openspec@2.4.1 validate --all --strict --no-interactive
 
+  artefatos:
+    name: Artefatos gerados e identificadores
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/gerar-artefatos.mjs --check
+
   markdownlint:
     name: Markdown lint
     runs-on: ubuntu-latest
