@@ -1,0 +1,11 @@
+# Mantenedores responsáveis por revisar mudanças no padrão PDCMM.
+# https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+*                   @erlimar
+
+# Mudanças normativas (specs e changes OpenSpec) e documentos de governança
+/openspec/          @erlimar
+/README.md          @erlimar
+/LICENSE*           @erlimar
+/CODE_OF_CONDUCT.md @erlimar
+/SECURITY.md        @erlimar

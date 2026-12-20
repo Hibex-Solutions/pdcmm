@@ -5,8 +5,8 @@
 PDCMM é um padrão para documentar os processos de gestão de uma empresa
 puramente digital, criado por _Hibex Solutions_ para documentar seus próprios
 processos e disponibilizar a seus colaboradores, e de forma gratuita sob os
-termos da [Licença Apache - versão 2.0](./LICENSE) a quem desejar implementar o
-padrão em suas próprias empresas.
+termos da [Licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](./LICENSE)
+a quem desejar implementar o padrão em suas próprias empresas.
 
 ## Definição de empresa puramente digital
 
@@ -144,8 +144,17 @@ npx markdownlint-cli2 "**/*.md"
 ```
 
 A integração contínua executa essas validações e uma verificação de links em
-todo pull request.
+todo pull request. O passo a passo completo está em [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## Licença
 
-Distribuído sob a [Licença Apache - versão 2.0](./LICENSE).
+O texto deste padrão está licenciado sob a
+[Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br).
+Você pode copiar, adaptar e redistribuir o PDCMM, inclusive para uso comercial,
+desde que dê o crédito adequado, por exemplo:
+
+> Baseado no PDCMM, de Hibex Solutions (<https://github.com/Hibex-Solutions/pdcmm>),
+> licenciado sob CC BY 4.0.
+
+Versões publicadas até julho de 2024 (v0.1.0) foram distribuídas sob a Licença
+Apache 2.0 e continuam disponíveis sob aqueles termos.

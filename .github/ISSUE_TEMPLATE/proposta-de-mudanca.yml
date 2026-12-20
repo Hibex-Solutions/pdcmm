@@ -1,0 +1,69 @@
+name: Proposta de mudança no padrão
+description: Sugira uma nova definição ou asserção, ou a alteração ou remoção de uma existente.
+title: "[Proposta] "
+labels: ["proposta", "triagem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por propor uma melhoria! Depois da triagem, propostas aceitas viram uma
+        **OpenSpec change** em `openspec/changes/`. Veja o [fluxo completo](https://github.com/Hibex-Solutions/pdcmm/blob/main/CONTRIBUTING.md#fluxo-de-uma-mudança-no-padrão).
+  - type: dropdown
+    id: definicao
+    attributes:
+      label: Definição afetada
+      multiple: true
+      options:
+        - "Nova definição"
+        - "Definição 1 - Tudo é digital"
+        - "Definição 2 - Tudo deve ter histórico armazenado"
+        - "Definição 3 - Toda propriedade da empresa deve estar catalogada"
+        - "Definição 4 - A composição dos colaboradores deve estar catalogada"
+        - "Definição 5 - Todos os produtos e serviços devem estar catalogados"
+        - "Definição 6 - Os colaboradores devem saber lidar com dados sensíveis"
+        - "Definição 7 - As asserções devem ser certificadas interna e periodicamente"
+        - "Guia geral (passos de implementação, conceitos)"
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema
+      description: Que situação real o padrão atual não resolve bem? Descreva antes de propor a solução.
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Mudança proposta
+      description: Se possível, escreva a asserção nova ou alterada como frase verificável ("A empresa deve...").
+    validations:
+      required: true
+  - type: textarea
+    id: validacao
+    attributes:
+      label: Como validar
+      description: Como uma empresa demonstraria que cumpre a asserção? Isso vira o scenario da spec.
+  - type: dropdown
+    id: impacto
+    attributes:
+      label: Impacto em quem já implementa o PDCMM
+      options:
+        - "Nenhum: só acrescenta (MINOR)"
+        - "Pode tirar empresas da conformidade (MAJOR)"
+        - "Não sei"
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+  - type: checkboxes
+    id: termos
+    attributes:
+      label: Confirmações
+      options:
+        - label: Procurei issues e changes abertas e não encontrei proposta igual.
+          required: true
+        - label: Concordo em seguir o [Código de Conduta](https://github.com/Hibex-Solutions/pdcmm/blob/main/CODE_OF_CONDUCT.md).
+          required: true

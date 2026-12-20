@@ -1,0 +1,30 @@
+name: Problema no texto
+description: Erro de digitação, link quebrado, trecho ambíguo, contraditório ou incompleto.
+title: "[Texto] "
+labels: ["editorial", "triagem"]
+body:
+  - type: input
+    id: local
+    attributes:
+      label: Onde está o problema
+      description: Arquivo e seção, ou o link para a linha.
+      placeholder: "README.md, Definição 5 - Implementando"
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição
+      description: O que está errado ou confuso?
+    validations:
+      required: true
+  - type: textarea
+    id: sugestao
+    attributes:
+      label: Sugestão de correção
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Contribuição
+      options:
+        - label: Posso abrir um pull request com a correção.

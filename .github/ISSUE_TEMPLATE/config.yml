@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Relatar problema de segurança
+    url: https://github.com/Hibex-Solutions/pdcmm/security/advisories/new
+    about: Não abra issue pública para problemas de segurança. Use o relato privado.
+  - name: Como contribuir
+    url: https://github.com/Hibex-Solutions/pdcmm/blob/main/CONTRIBUTING.md
+    about: Leia o fluxo de proposta via OpenSpec antes de abrir uma issue.
