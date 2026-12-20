@@ -19,10 +19,15 @@ incompatíveis.
 - Política de segurança com relato privado de vulnerabilidades.
 - Modelos de issue e pull request, e arquivo CODEOWNERS.
 - Este CHANGELOG.
+- Definição 7, "As asserções devem ser certificadas interna e periodicamente",
+  como spec `definition7-recertification`.
+- Implementação de referência das Definições 6 e 7, e estrutura do repositório
+  de plataforma na Definição 5.
 - Banner ilustrativo do projeto em `.github/assets/banner.svg`.
 
 ### Alterado
 
+- Correções de digitação e concordância no README e na implementação de referência.
 - Licença do texto alterada de Apache-2.0 para Creative Commons Atribuição 4.0
   Internacional (CC BY 4.0), mais adequada a um padrão em texto. A v0.1.0
   continua disponível sob Apache-2.0.

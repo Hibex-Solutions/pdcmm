@@ -87,7 +87,7 @@ cenários (`WHEN`/`THEN`) que mostram como validá-lo.
 | 4 | A composição dos colaboradores deve estar catalogada | [definition4-collaborators](./openspec/specs/definition4-collaborators/spec.md) | [definition4-collaborators.md](./implementations/definition4-collaborators.md) |
 | 5 | Todos os produtos e serviços devem estar catalogados | [definition5-products](./openspec/specs/definition5-products/spec.md) | [definition5-products.md](./implementations/definition5-products.md) |
 | 6 | Os colaboradores devem saber lidar com dados sensíveis | [definition6-sensitive-data](./openspec/specs/definition6-sensitive-data/spec.md) | [definition6-sensitive-data.md](./implementations/definition6-sensitive-data.md) |
-| 7 | As asserções devem ser certificadas interna e periodicamente | _Pendente_ | [definition7-recertification.md](./implementations/definition7-recertification.md) |
+| 7 | As asserções devem ser certificadas interna e periodicamente | [definition7-recertification](./openspec/specs/definition7-recertification/spec.md) | [definition7-recertification.md](./implementations/definition7-recertification.md) |
 
 Quer ver um exemplo real? A _Hibex Solutions_ publica a própria implementação
 em [`docs/implementacao-referencia.md`](./docs/implementacao-referencia.md).
@@ -125,11 +125,10 @@ docs/                  # implementação de referência da Hibex Solutions
 
 ## Roadmap
 
-Pendências conhecidas no padrão:
+Concluído:
 
-- [ ] Definição 7: texto e asserções ainda não escritos.
-- [ ] Definição 6: implementação de referência ainda não escrita.
-- [ ] Definição 5: falta a referência à documentação sobre "estrutura de projetos de plataforma".
+- [x] Definições 1 a 7 especificadas com OpenSpec, com implementação de referência.
+- [x] Guia de contribuição, Código de Conduta e política de segurança.
 
 Ideias para o futuro:
 
